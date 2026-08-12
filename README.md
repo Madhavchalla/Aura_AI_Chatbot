@@ -12,25 +12,27 @@
 ## 🖼️ Application Screenshots & Interface Showcase
 
 ### 1. Initial App Window
-![Initial App Window](outputs\output1.png)
+![Initial App Window](outputs/output1.png)
 
 ### 2. Registration Page
-![Registration Page](outputs\output2.png)
+![Registration Page](outputs/output2.png)
 
 ### 3. Login Page
-![Login Page](outputs\output3.png)
+![Login Page](outputs/output3.png)
 
 ### 4. Oauth Google Sign In
-![Oauth Google Sign In](outputs\output4.png)
+![Oauth Google Sign In](outputs/output4.png)
 
 ### 5. Prompting 
-![Conversation Mode](outputs\output5.png)
+![Conversation Mode](outputs/output5.png)
 
-![Conversation Mode](outputs\output6.png)
+![Conversation Mode](outputs/output6.png)
 
 ### 6. Voice-to-Voice (V2V) Conversation
 
-https://youtu.be/fO5q8_q79n8?si=G359i3o_K8yv_7Uq
+https://github.com/user-attachments/assets/360ff1de-ebb9-4079-9aff-15f4549c8fde
+
+
 
 ---
 
