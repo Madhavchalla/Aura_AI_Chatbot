@@ -1,0 +1,21 @@
+{
+  "name": "fastapi-ai-chatbot-api",
+  "version": "0.2.0",
+  "description": "Multimodal AI Chatbot API built with Python, FastAPI, and MongoDB.",
+  "main": "app/main.py",
+  "scripts": {
+    "start": "python -m uvicorn app.main:app --port 5000",
+    "dev": "python -m uvicorn app.main:app --port 5000 --reload",
+    "test": "python test-backend.py"
+  },
+  "keywords": [
+    "fastapi",
+    "python",
+    "chatbot",
+    "gemini",
+    "openai",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT"
+}
